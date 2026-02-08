@@ -1,0 +1,20 @@
+lzc-sdk-version: "0.1"
+name: Kokoro FastAPI
+package: xyz.mxue.kokorofastapi
+version: 0.0.1
+description: Kokoro 是一个开放重量级 TTS 模型，拥有 8200 万个参数。尽管它采用轻量级架构，但它的质量却可与大型模型相媲美，而且速度更快、成本更低。
+homepage: https://github.com/remsky/Kokoro-FastAPI
+author: remsky
+application:
+  subdomain: kokorofastapi
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://kokoro.xyz.mxue.kokorofastapi.lzcapp:8880/web/
+    - /v1=http://kokoro.xyz.mxue.kokorofastapi.lzcapp:8880/v1
+services:
+  kokoro:
+    image: registry.lazycat.cloud/mxuexxmy/remsky/kokoro-fastapi-cpu:1bee4416091537b5

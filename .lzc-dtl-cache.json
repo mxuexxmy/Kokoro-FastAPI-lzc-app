@@ -1,0 +1,28 @@
+{
+  "name": "Kokoro FastAPI",
+  "package": "xyz.mxue.kokorofastapi",
+  "description": "Kokoro 是一个开放重量级 TTS 模型，拥有 8200 万个参数。尽管它采用轻量级架构，但它的质量却可与大型模型相媲美，而且速度更快、成本更低。",
+  "homepage": "https://github.com/remsky/Kokoro-FastAPI",
+  "author": "remsky",
+  "app_features": [],
+  "subdomain": "kokorofastapi",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "kokoro_8343_8880": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/web/"
+    }
+  },
+  "image_ghcr.io_remsky_kokoro-fastapi-cpu_v0.2.1": {
+    "originalImage": "ghcr.io/remsky/kokoro-fastapi-cpu:v0.2.1",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/remsky/kokoro-fastapi-cpu:1bee4416091537b5",
+    "timestamp": "2025-03-30T13:00:25.175Z"
+  }
+}

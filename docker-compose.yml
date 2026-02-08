@@ -1,0 +1,6 @@
+services:
+  kokoro:
+    image: ghcr.io/remsky/kokoro-fastapi-cpu:v0.2.1
+    container_name: Kokoro
+    ports:
+      - 8343:8880
